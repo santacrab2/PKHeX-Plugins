@@ -38,18 +38,6 @@ Jolly Nature
 - Body Slam
 - Counter
 
-Poliwag (F)
-Ability: Water Absorb
-Level: 5
-Shiny: Yes
-Relaxed Nature
-~=Version=E
-.Version=3
-- Ice Ball
-- Splash
-- Haze
-- Mist
-
 Psyduck
 Shiny: Yes
 Language: Japanese
@@ -67,19 +55,6 @@ Ball: Master Ball
 .Version=3
 - Teleport
 
-Machop (F)
-IVs: 0 SpA
-Ability: Guts
-Level: 5
-Shiny: Yes
-Adamant Nature
-~=Version=E
-.Version=3
-- Encore
-- Smelling Salts
-- Counter
-- Rolling Kick
-
 Geodude (F)
 IVs: 19 HP / 19 Atk / 3 Def / 0 SpA / 25 SpD / 12 Spe
 Ability: Rock Head
@@ -93,32 +68,6 @@ Ball: Master Ball
 - Body Slam
 - Counter
 - Rollout
-
-Gastly (F)
-IVs: 0 Atk
-Ability: Levitate
-Level: 5
-Shiny: Yes
-Timid Nature
-~=Version=E
-.Version=3
-- Perish Song
-- Psywave
-- Haze
-- Grudge
-
-Drowzee (M)
-IVs: 0 SpA
-Ability: Insomnia
-Level: 5
-Shiny: Yes
-Jolly Nature
-~=Version=E
-.Version=3
-- Barrier
-- Assist
-- Role Play
-- Fire Punch
 
 Rhyhorn (M)
 IVs: 11 SpA / 30 SpD
@@ -146,19 +95,6 @@ Adamant Nature
 - Double-Edge
 - Seismic Toss
 - Body Slam
-
-Mr. Mime (F)
-IVs: 0 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
-Ability: Soundproof
-Level: 5
-Shiny: Yes
-Timid Nature
-~=Version=E
-.Version=3
-- Future Sight
-- Fake Out
-- Trick
-- Hypnosis
 
 Lucky (Ditto)
 Ability: Limber
@@ -479,44 +415,6 @@ Calm Nature
 - Ancient Power
 - Flail
 
-Tyrogue (M)
-IVs: 0 SpA
-Ability: Guts
-Level: 5
-Shiny: Yes
-Adamant Nature
-~=Version=E
-.Version=3
-- Rapid Spin
-- High Jump Kick
-- Mach Punch
-- Helping Hand
-
-Elekid (F)
-Ability: Static
-Level: 5
-Shiny: Yes
-Naive Nature
-~=Version=E
-.Version=3
-- Cross Chop
-- Rolling Kick
-- Barrier
-- Karate Chop
-
-Magby (F)
-IVs: 0 Atk / 30 SpA
-Ability: Flame Body
-Level: 5
-Shiny: Yes
-Timid Nature
-~=Version=E
-.Version=3
-- Cross Chop
-- Mega Punch
-- Barrier
-- Screech
-
 Miltank (F) @ Moomoo Milk
 IVs: 25 HP / 30 Atk / 16 Def / 2 SpA / 9 SpD / 0 Spe
 Ability: Thick Fat
@@ -748,19 +646,6 @@ Ball: Master Ball
 - Leech Life
 - Mind Reader
 
-Makuhita (F)
-IVs: 0 SpA
-Ability: Guts
-Level: 5
-Shiny: Yes
-Adamant Nature
-~=Version=E
-.Version=3
-- Cross Chop
-- Helping Hand
-- Dynamic Punch
-- Counter
-
 Gumdrop (Azurill) (F)
 IVs: 0 HP / 0 Def / 0 SpA / 0 SpD / 0 Spe
 Ability: Thick Fat
@@ -784,19 +669,6 @@ Sassy Nature
 - Foresight
 - Recover
 - Shadow Ball
-
-Meditite (M)
-IVs: 0 SpA
-Ability: Pure Power
-Level: 5
-Shiny: Yes
-Jolly Nature
-~=Version=E
-.Version=3
-- Fake Out
-- Baton Pass
-- Dynamic Punch
-- Foresight
 
 Pikachu (Plusle) (F)
 IVs: 12 HP / 0 Atk / 10 Def / 10 SpA / 8 Spe

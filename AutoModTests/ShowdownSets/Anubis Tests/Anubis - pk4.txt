@@ -47,19 +47,6 @@ Language: Japanese
 .Version=8
 - Transform
 
-Aerodactyl (M)
-IVs: 8 SpA
-Ability: Rock Head
-Level: 1
-Shiny: Yes
-Jolly Nature
-~=Version=HGSS
-.Version=8
-- Pursuit
-- Whirlwind
-- Curse
-- Steel Wing
-
 Articuno
 Ability: Pressure
 Level: 50
@@ -196,19 +183,6 @@ Calm Nature
 - Mirror Coat
 - Mud Sport
 - Signal Beam
-
-Skarmory (M)
-IVs: 10 Atk
-Ability: Sturdy
-Level: 1
-Shiny: Yes
-Bold Nature
-~=Version=HGSS
-.Version=8
-- Brave Bird
-- Curse
-- Whirlwind
-- Assurance
 
 Raikou @ Micle Berry
 IVs: 30 Atk / 30 Def

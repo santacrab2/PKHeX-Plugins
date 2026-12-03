@@ -603,20 +603,6 @@ Language: Japanese
 - Dragon Pulse
 - Protect
 
-Smeargle (F) @ Silk Scarf
-Ability: Technician
-Level: 50
-Jolly Nature
-Ball: Cherish Ball
-Language: Japanese
-~=Location=40039
-~=Version=BW
-.Version=21
-- False Swipe
-- Spore
-- Odor Sleuth
-- Mean Look
-
 ENTEI (Entei)
 IVs: 11 HP / 30 Atk / 22 Def / 8 SpA / 25 SpD
 Ability: Pressure
@@ -1748,19 +1734,6 @@ Language: Japanese
 - Helping Hand
 - Refresh
 - Double Slap
-
-Cottonee (F)
-IVs: 0 Atk
-Ability: Prankster
-Level: 1
-Shiny: Yes
-Timid Nature
-~=Version=BW
-.Version=21
-- Encore
-- Worry Seed
-- Memento
-- Switcheroo
 
 Whimsicott (F) @ Cheri Berry
 IVs: 0 Atk
