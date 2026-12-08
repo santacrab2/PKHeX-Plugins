@@ -28,7 +28,6 @@ public class TrainerTemplates : AutoModPlugin
 
         var preservesettings = ParseSettings.Settings.Handler.CheckActiveHandler;
         ParseSettings.Settings.Handler.CheckActiveHandler = false;
-        var BoxData = new Span<byte>();
         for (int i = 1; i < 52; i++)
         {
             if (!Enum.IsDefined(typeof(GameVersion), (byte)i))
@@ -47,6 +46,7 @@ public class TrainerTemplates : AutoModPlugin
             var set = new RegenTemplate(new ShowdownSet(text), (byte)gen);
 
             var temp = BlankSaveFile.Get((GameVersion)i, TrainerSettings.DefaultOT);
+            Span<byte> BoxData = new byte[400];
             var result = temp.GetLegalFromSet(set);
             result.Created.WriteEncryptedDataStored(BoxData);
             File.WriteAllBytes(TrainerPath + "/" + result.Created.FileName, BoxData);
